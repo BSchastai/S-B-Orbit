@@ -56,6 +56,7 @@ Se pedir FUSE: `sudo apt install libfuse2` (Ubuntu) ou `sudo pacman -S fuse2` (A
 - **Explorar sem abrir instância**: escolha em quais instâncias instalar (várias de uma vez) ou crie uma nova já certa para o mod. Mods Fabric no Forge com o Sinytra Connector também são reconhecidos.
 - **Pronto para jogar**: pacotes iniciais (Otimizado, Bonito com shaders e **Ver longe** com Voxy/Distant Horizons), otimização da JVM explicada e Java baixado sozinho.
 - **Prints**: galeria com os prints de todas as instâncias, e o print tirado no jogo (F2) já vai para o Ctrl+V.
+- **Exportar para servidor**: gera um `.zip` pronto para hospedagem ou PC, sem os mods que só funcionam no jogo (Sodium, minimapas, HUD), com configs e KubeJS, mundo opcional, RAM recomendada e scripts de iniciar.
 - **Cuida dos seus mundos**: backups manuais e automáticos (ao fechar o jogo, por dia ou por semana, e antes de atualizar).
 - **Servidores**: lista com status ao vivo e entrar direto pelo launcher.
 - **Ajustes do jogo** dentro do launcher: FOV, gráficos, sons, shaders e configurações de mods.
